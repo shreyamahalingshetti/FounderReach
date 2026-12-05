@@ -1,0 +1,56 @@
+{
+  "generatedAt": "2026-12-05T16:19:42.058Z",
+  "totalFounders": 0,
+  "counts": {
+    "VALID": 0,
+    "RISKY": 0,
+    "INVALID": 0,
+    "UNKNOWN": 0
+  },
+  "percentages": {
+    "VALID": 0,
+    "RISKY": 0,
+    "INVALID": 0,
+    "UNKNOWN": 0
+  },
+  "byMethod": {
+    "publicPage": 0,
+    "pattern": 0
+  },
+  "catchAllDomains": 0,
+  "byProvider": {
+    "google": {
+      "total": 0,
+      "VALID": 0,
+      "RISKY": 0,
+      "INVALID": 0,
+      "UNKNOWN": 0,
+      "unknownSharePct": 0
+    },
+    "microsoft": {
+      "total": 0,
+      "VALID": 0,
+      "RISKY": 0,
+      "INVALID": 0,
+      "UNKNOWN": 0,
+      "unknownSharePct": 0
+    },
+    "zoho": {
+      "total": 0,
+      "VALID": 0,
+      "RISKY": 0,
+      "INVALID": 0,
+      "UNKNOWN": 0,
+      "unknownSharePct": 0
+    },
+    "other": {
+      "total": 0,
+      "VALID": 0,
+      "RISKY": 0,
+      "INVALID": 0,
+      "UNKNOWN": 0,
+      "unknownSharePct": 0
+    }
+  },
+  "results": []
+}

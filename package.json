@@ -1,0 +1,40 @@
+{
+  "name": "proofr-outreach",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "seed": "tsx scripts/seed.ts",
+    "build:data": "tsx scripts/build-data.ts",
+    "load:emails": "tsx scripts/load-emails.ts",
+    "verify:emails": "tsx scripts/verify-emails.ts",
+    "verify:dry": "tsx scripts/verify-emails.ts --dry-run",
+    "test:verify": "tsx scripts/test-verify.ts"
+  },
+  "dependencies": {
+    "@prisma/client": "^6.19.3",
+    "dotenv": "^18.0.10",
+    "next": "16.5.0",
+    "nodemailer": "^10.6.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "unpdf": "^2.2.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/node": "^20",
+    "@types/nodemailer": "^8.0.2",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^10",
+    "eslint-config-next": "16.5.0",
+    "exceljs": "^4.4.0",
+    "prisma": "^6.19.3",
+    "tailwindcss": "4.3.3",
+    "tsx": "^4.23.15",
+    "typescript": "^5"
+  }
+}

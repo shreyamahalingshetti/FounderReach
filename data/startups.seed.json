@@ -1,0 +1,1764 @@
+[
+  {
+    "name": "GreyLabs AI",
+    "domain": "greylabs.ai",
+    "sector": "fintech",
+    "city": "Mumbai",
+    "description": "",
+    "whyWorkHere": "",
+    "sourceUrl": "https://ai.elevationcapital.com/portfolio; https://www.linkedin.com/company/greylabs-ai; https://greylabs.ai/about",
+    "founders": [
+      {
+        "name": "Aman Goel",
+        "role": "Founder",
+        "education": [
+          "IIT Bombay"
+        ],
+        "pastCompanies": [],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://ai.elevationcapital.com/portfolio; https://www.linkedin.com/company/greylabs-ai; https://greylabs.ai/about"
+      },
+      {
+        "name": "Harshita Srivastava",
+        "role": "Founder",
+        "education": [
+          "IIT Kanpur"
+        ],
+        "pastCompanies": [],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://ai.elevationcapital.com/portfolio; https://www.linkedin.com/company/greylabs-ai; https://greylabs.ai/about"
+      },
+      {
+        "name": "Shreyas Patel",
+        "role": "Founder",
+        "education": [],
+        "pastCompanies": [],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://ai.elevationcapital.com/portfolio; https://www.linkedin.com/company/greylabs-ai"
+      },
+      {
+        "name": "Raj Sanghavi",
+        "role": "Founder",
+        "education": [],
+        "pastCompanies": [],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://ai.elevationcapital.com/portfolio; https://www.linkedin.com/company/greylabs-ai"
+      },
+      {
+        "name": "Debabrata Basak",
+        "role": "Founder",
+        "education": [],
+        "pastCompanies": [],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://ai.elevationcapital.com/portfolio; https://www.linkedin.com/company/greylabs-ai"
+      },
+      {
+        "name": "Shivam Gupta",
+        "role": "Founder",
+        "education": [],
+        "pastCompanies": [],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://ai.elevationcapital.com/portfolio; https://www.linkedin.com/company/greylabs-ai"
+      }
+    ]
+  },
+  {
+    "name": "SpeakX",
+    "domain": "speakx.ai",
+    "sector": "edtech",
+    "city": "Gurugram",
+    "description": "",
+    "whyWorkHere": "",
+    "sourceUrl": "https://ai.elevationcapital.com/portfolio; https://www.linkedin.com/company/speakx/",
+    "founders": [
+      {
+        "name": "Arpit Mittal",
+        "role": "Founder",
+        "education": [],
+        "pastCompanies": [],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://ai.elevationcapital.com/portfolio; https://www.linkedin.com/company/speakx/"
+      }
+    ]
+  },
+  {
+    "name": "Clear",
+    "domain": "clear.in",
+    "sector": "fintech",
+    "city": "Bengaluru",
+    "description": "",
+    "whyWorkHere": "",
+    "sourceUrl": "https://www.ycombinator.com/companies/cleartax",
+    "founders": [
+      {
+        "name": "Archit Gupta",
+        "role": "Founder/CEO",
+        "education": [],
+        "pastCompanies": [],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ycombinator.com/companies/cleartax"
+      },
+      {
+        "name": "Srivatsan Chari",
+        "role": "Founder/Head of Product",
+        "education": [],
+        "pastCompanies": [],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ycombinator.com/companies/cleartax"
+      },
+      {
+        "name": "Ankit Solanki",
+        "role": "Founder/CTO",
+        "education": [],
+        "pastCompanies": [],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ycombinator.com/companies/cleartax"
+      }
+    ]
+  },
+  {
+    "name": "xPay",
+    "domain": "xpaycheckout.com",
+    "sector": "fintech",
+    "city": "Bengaluru",
+    "description": "",
+    "whyWorkHere": "",
+    "sourceUrl": "https://www.ycombinator.com/companies/xpay/jobs",
+    "founders": [
+      {
+        "name": "Rakshit Bansal",
+        "role": "Founder",
+        "education": [],
+        "pastCompanies": [],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ycombinator.com/companies/xpay/jobs"
+      },
+      {
+        "name": "Aniket Gupta",
+        "role": "CEO",
+        "education": [],
+        "pastCompanies": [],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ycombinator.com/companies/xpay/jobs"
+      }
+    ]
+  },
+  {
+    "name": "Infinity",
+    "domain": "infinityapp.in",
+    "sector": "fintech",
+    "city": "Bengaluru",
+    "description": "",
+    "whyWorkHere": "",
+    "sourceUrl": "https://www.ycombinator.com/companies/infinity",
+    "founders": [
+      {
+        "name": "Sourav Choraria",
+        "role": "Founder/CEO",
+        "education": [],
+        "pastCompanies": [
+          "ClinMD",
+          "Paytm Money"
+        ],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ycombinator.com/companies/infinity"
+      },
+      {
+        "name": "Sidharth Choraria",
+        "role": "Founder",
+        "education": [],
+        "pastCompanies": [
+          "ClinMD",
+          "Amazon",
+          "Paytm",
+          "MakeMyTrip"
+        ],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ycombinator.com/companies/infinity"
+      }
+    ]
+  },
+  {
+    "name": "Redapto",
+    "domain": "redapto.com",
+    "sector": "ai",
+    "city": "Bengaluru",
+    "description": "",
+    "whyWorkHere": "",
+    "sourceUrl": "https://www.ycombinator.com/companies/redapto",
+    "founders": [
+      {
+        "name": "Anirudh Pupneja",
+        "role": "Founder",
+        "education": [],
+        "pastCompanies": [
+          "Coinbase"
+        ],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ycombinator.com/companies/redapto"
+      }
+    ]
+  },
+  {
+    "name": "Kosh",
+    "domain": "getkosh.com",
+    "sector": "fintech",
+    "city": "Gurugram",
+    "description": "",
+    "whyWorkHere": "",
+    "sourceUrl": "https://www.ycombinator.com/companies/kosh",
+    "founders": [
+      {
+        "name": "Sahil Bansal",
+        "role": "Founder",
+        "education": [
+          "IIT Delhi"
+        ],
+        "pastCompanies": [
+          "Goldman Sachs"
+        ],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ycombinator.com/companies/kosh"
+      },
+      {
+        "name": "Aayush Goel",
+        "role": "Founder",
+        "education": [
+          "IIT Delhi"
+        ],
+        "pastCompanies": [
+          "Goldman Sachs"
+        ],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ycombinator.com/companies/kosh"
+      }
+    ]
+  },
+  {
+    "name": "Ressl AI",
+    "domain": "ressl.ai",
+    "sector": "ai",
+    "city": "Bengaluru",
+    "description": "",
+    "whyWorkHere": "",
+    "sourceUrl": "https://www.ycombinator.com/companies/ressl-ai",
+    "founders": [
+      {
+        "name": "Arushi Gandhi",
+        "role": "Founder/CEO",
+        "education": [],
+        "pastCompanies": [
+          "Microsoft"
+        ],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ycombinator.com/companies/ressl-ai"
+      },
+      {
+        "name": "Abhishek E",
+        "role": "Founder/CTO",
+        "education": [
+          "IIT Bombay"
+        ],
+        "pastCompanies": [],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ycombinator.com/companies/ressl-ai"
+      }
+    ]
+  },
+  {
+    "name": "Lab0",
+    "domain": "lab0.ai",
+    "sector": "ai",
+    "city": "Bengaluru",
+    "description": "",
+    "whyWorkHere": "",
+    "sourceUrl": "https://www.ycombinator.com/companies/lab0",
+    "founders": [
+      {
+        "name": "Onkar Borade",
+        "role": "Founder/CEO",
+        "education": [
+          "IIT Bombay"
+        ],
+        "pastCompanies": [],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ycombinator.com/companies/lab0"
+      },
+      {
+        "name": "Lakshya Gupta",
+        "role": "Founder/CTO",
+        "education": [],
+        "pastCompanies": [
+          "Emergent"
+        ],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ycombinator.com/companies/lab0"
+      }
+    ]
+  },
+  {
+    "name": "marketfeed",
+    "domain": "marketfeed.com",
+    "sector": "fintech",
+    "city": "Bengaluru",
+    "description": "",
+    "whyWorkHere": "",
+    "sourceUrl": "https://www.ycombinator.com/companies/marketfeed; https://www.marketfeed.com/privacy-policy",
+    "founders": [
+      {
+        "name": "Sharique Samsudheen",
+        "role": "Founder",
+        "education": [],
+        "pastCompanies": [],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ycombinator.com/companies/marketfeed; https://www.marketfeed.com/privacy-policy"
+      },
+      {
+        "name": "Sooraj Elamana",
+        "role": "Founder",
+        "education": [],
+        "pastCompanies": [],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ycombinator.com/companies/marketfeed; https://www.marketfeed.com/privacy-policy"
+      }
+    ]
+  },
+  {
+    "name": "OneFin",
+    "domain": "onefin.in",
+    "sector": "fintech",
+    "city": "Bengaluru",
+    "description": "",
+    "whyWorkHere": "",
+    "sourceUrl": "https://www.ycombinator.com/companies/onefin; https://www.onefin.in/; https://foundertrace.com/companies/onefin/",
+    "founders": [
+      {
+        "name": "Pratish Gandhi",
+        "role": "Founder/CEO",
+        "education": [
+          "Chennai Mathematical Institute"
+        ],
+        "pastCompanies": [
+          "Societe Generale",
+          "Goldman Sachs"
+        ],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ycombinator.com/companies/onefin; https://www.onefin.in/; https://foundertrace.com/companies/onefin/"
+      },
+      {
+        "name": "Harshit Vaishnav",
+        "role": "Founder",
+        "education": [
+          "IIT Madras"
+        ],
+        "pastCompanies": [
+          "Goldman Sachs"
+        ],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ycombinator.com/companies/onefin; https://www.onefin.in/; https://foundertrace.com/founders/harshit-vaishnav/"
+      }
+    ]
+  },
+  {
+    "name": "CORE",
+    "domain": "getcore.me",
+    "sector": "ai",
+    "city": "Bengaluru",
+    "description": "",
+    "whyWorkHere": "",
+    "sourceUrl": "https://www.ycombinator.com/companies/heysol; https://www.linkedin.com/company/getcore",
+    "founders": [
+      {
+        "name": "Manik Aggarwal",
+        "role": "Founder",
+        "education": [],
+        "pastCompanies": [
+          "Velocity",
+          "American Express"
+        ],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ycombinator.com/companies/heysol; https://www.linkedin.com/company/getcore"
+      },
+      {
+        "name": "Manoj Koncha",
+        "role": "Founder",
+        "education": [],
+        "pastCompanies": [
+          "Velocity",
+          "Emtropy Labs"
+        ],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ycombinator.com/companies/heysol; https://www.linkedin.com/company/getcore"
+      }
+    ]
+  },
+  {
+    "name": "Kaagaz",
+    "domain": "kaagaz.app",
+    "sector": "saas",
+    "city": "Gurugram",
+    "description": "",
+    "whyWorkHere": "",
+    "sourceUrl": "https://www.ycombinator.com/companies/kaagaz/jobs; https://kaagaz.app/team",
+    "founders": [
+      {
+        "name": "Tamanjit Bindra",
+        "role": "Founder",
+        "education": [
+          "Army Institute of Technology Pune"
+        ],
+        "pastCompanies": [
+          "Dell-Perot",
+          "MagicBricks",
+          "Raftaar.in",
+          "Tapp Me"
+        ],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ycombinator.com/companies/kaagaz/jobs; https://kaagaz.app/team"
+      },
+      {
+        "name": "Snehanshu Gandhi",
+        "role": "Founder",
+        "education": [
+          "IIT Bombay",
+          "Indian School of Business"
+        ],
+        "pastCompanies": [
+          "INI Consulting",
+          "Goodhope Asia",
+          "Tapp Me"
+        ],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ycombinator.com/companies/kaagaz/jobs; https://kaagaz.app/team"
+      },
+      {
+        "name": "Gaurav Shrishrimal",
+        "role": "Founder",
+        "education": [
+          "IIT Kanpur"
+        ],
+        "pastCompanies": [
+          "Credit Suisse",
+          "Tapp Me",
+          "Sorted AI"
+        ],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ycombinator.com/companies/kaagaz/jobs; https://kaagaz.app/team; https://iitk.ac.in/dora/profile/Mr-Gaurav-Shrishrimal"
+      }
+    ]
+  },
+  {
+    "name": "FamPay",
+    "domain": "fampay.in",
+    "sector": "fintech",
+    "city": "Bengaluru",
+    "description": "",
+    "whyWorkHere": "",
+    "sourceUrl": "https://www.ycombinator.com/companies/fampay; https://wellfound.com/company/fampay/people",
+    "founders": [
+      {
+        "name": "Sambhav Jain",
+        "role": "Founder",
+        "education": [
+          "IIT Roorkee"
+        ],
+        "pastCompanies": [
+          "Rivigo"
+        ],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ycombinator.com/companies/fampay; https://wellfound.com/company/fampay/people"
+      },
+      {
+        "name": "Kush Taneja",
+        "role": "Founder",
+        "education": [],
+        "pastCompanies": [
+          "PhonePe",
+          "ShareChat",
+          "1mg"
+        ],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ycombinator.com/companies/fampay; https://wellfound.com/company/fampay/people"
+      }
+    ]
+  },
+  {
+    "name": "Bimaplan",
+    "domain": "bimaplan.co",
+    "sector": "insurtech",
+    "city": "Bengaluru",
+    "description": "",
+    "whyWorkHere": "",
+    "sourceUrl": "https://www.ycombinator.com/companies/bimaplan; https://bimaplan.co/",
+    "founders": [
+      {
+        "name": "Vikul Goyal",
+        "role": "Founder",
+        "education": [
+          "Harvard Business School",
+          "IIT Guwahati"
+        ],
+        "pastCompanies": [
+          "Carcrew",
+          "Bessemer Venture Partners",
+          "GSF Accelerator"
+        ],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ycombinator.com/companies/bimaplan; https://bimaplan.co/"
+      }
+    ]
+  },
+  {
+    "name": "FrontPage",
+    "domain": "front.page",
+    "sector": "fintech",
+    "city": "Bengaluru",
+    "description": "",
+    "whyWorkHere": "",
+    "sourceUrl": "https://www.ycombinator.com/companies/frontpage; https://front.page/",
+    "founders": [
+      {
+        "name": "Avijit Sharma",
+        "role": "Founder/CEO",
+        "education": [
+          "IIT Delhi"
+        ],
+        "pastCompanies": [],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ycombinator.com/companies/frontpage; https://front.page/"
+      }
+    ]
+  },
+  {
+    "name": "SALT",
+    "domain": "salt.pe",
+    "sector": "fintech",
+    "city": "Bengaluru",
+    "description": "",
+    "whyWorkHere": "",
+    "sourceUrl": "https://www.ycombinator.com/companies/salt",
+    "founders": [
+      {
+        "name": "Ankit Parasher",
+        "role": "Founder",
+        "education": [
+          "IIT Kharagpur"
+        ],
+        "pastCompanies": [
+          "LetsTransport"
+        ],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ycombinator.com/companies/salt"
+      },
+      {
+        "name": "Udita Pal",
+        "role": "Founder",
+        "education": [],
+        "pastCompanies": [],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ycombinator.com/companies/salt"
+      }
+    ]
+  },
+  {
+    "name": "CashBook",
+    "domain": "cashbook.in",
+    "sector": "fintech",
+    "stage": "seed",
+    "city": "Bengaluru",
+    "description": "",
+    "whyWorkHere": "",
+    "sourceUrl": "https://www.ycombinator.com/companies/cashbook",
+    "founders": [
+      {
+        "name": "Vivek Kumar",
+        "role": "Founder",
+        "education": [],
+        "pastCompanies": [],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ycombinator.com/companies/cashbook"
+      },
+      {
+        "name": "Ashutosh Pathak",
+        "role": "Founder/CTO",
+        "education": [],
+        "pastCompanies": [],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ycombinator.com/companies/cashbook"
+      }
+    ]
+  },
+  {
+    "name": "GoSats",
+    "domain": "gosats.io",
+    "sector": "fintech",
+    "stage": "series-a",
+    "city": "Bengaluru",
+    "description": "",
+    "whyWorkHere": "",
+    "sourceUrl": "https://www.ycombinator.com/companies/gosats",
+    "founders": [
+      {
+        "name": "Mohammed Roshan",
+        "role": "Founder",
+        "education": [],
+        "pastCompanies": [],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ycombinator.com/companies/gosats"
+      },
+      {
+        "name": "Roshni Aslam",
+        "role": "Founder",
+        "education": [],
+        "pastCompanies": [],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ycombinator.com/companies/gosats"
+      }
+    ]
+  },
+  {
+    "name": "Koshex",
+    "domain": "koshex.com",
+    "sector": "fintech",
+    "city": "Bengaluru",
+    "description": "",
+    "whyWorkHere": "",
+    "sourceUrl": "https://www.ycombinator.com/companies/koshex",
+    "founders": [
+      {
+        "name": "Akash Agrawal",
+        "role": "Founder",
+        "education": [],
+        "pastCompanies": [
+          "Ola",
+          "Capital Float",
+          "Rothschild",
+          "UBS Investment Bank"
+        ],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ycombinator.com/companies/koshex"
+      },
+      {
+        "name": "Komal Kumar Gupta",
+        "role": "Founder",
+        "education": [],
+        "pastCompanies": [],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ycombinator.com/companies/koshex"
+      }
+    ]
+  },
+  {
+    "name": "Reclaim Protocol",
+    "domain": "reclaimprotocol.org",
+    "sector": "ai",
+    "stage": "series-a",
+    "city": "Hyderabad",
+    "description": "",
+    "whyWorkHere": "",
+    "sourceUrl": "https://www.ycombinator.com/companies/reclaim-protocol",
+    "founders": [
+      {
+        "name": "Madhavan Malolan",
+        "role": "Founder",
+        "education": [],
+        "pastCompanies": [],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ycombinator.com/companies/reclaim-protocol"
+      },
+      {
+        "name": "Sriharsha Karamchati",
+        "role": "Founder",
+        "education": [],
+        "pastCompanies": [],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ycombinator.com/companies/reclaim-protocol"
+      }
+    ]
+  },
+  {
+    "name": "Cashfree Payments",
+    "domain": "cashfree.com",
+    "sector": "fintech",
+    "city": "Bengaluru",
+    "description": "",
+    "whyWorkHere": "",
+    "sourceUrl": "https://www.ycombinator.com/companies/cashfree-payments",
+    "founders": [
+      {
+        "name": "Akash Sinha",
+        "role": "Founder",
+        "education": [],
+        "pastCompanies": [],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ycombinator.com/companies/cashfree-payments"
+      },
+      {
+        "name": "Reeju Datta",
+        "role": "Founder",
+        "education": [],
+        "pastCompanies": [],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ycombinator.com/companies/cashfree-payments"
+      }
+    ]
+  },
+  {
+    "name": "Slidely AI",
+    "domain": "slidely.ai",
+    "sector": "ai",
+    "city": "Bengaluru",
+    "description": "",
+    "whyWorkHere": "",
+    "sourceUrl": "https://www.ycombinator.com/companies/slidely-ai",
+    "founders": [
+      {
+        "name": "Apoorve Singhal",
+        "role": "Co-founder & CEO",
+        "education": [
+          "IIT Kharagpur"
+        ],
+        "pastCompanies": [],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ycombinator.com/companies/slidely-ai"
+      },
+      {
+        "name": "Nikhil Shah",
+        "role": "Founder",
+        "education": [],
+        "pastCompanies": [
+          "Amazon Science"
+        ],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ycombinator.com/companies/slidely-ai"
+      }
+    ]
+  },
+  {
+    "name": "Result",
+    "domain": "result.dev",
+    "sector": "saas",
+    "city": "Mumbai",
+    "description": "",
+    "whyWorkHere": "",
+    "sourceUrl": "https://www.ycombinator.com/companies/result",
+    "founders": [
+      {
+        "name": "Aaryan Kushwah",
+        "role": "Founder/CEO",
+        "education": [
+          "Georgia Tech"
+        ],
+        "pastCompanies": [],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ycombinator.com/companies/result"
+      },
+      {
+        "name": "Savio Martin",
+        "role": "Founder/CTO",
+        "education": [],
+        "pastCompanies": [],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ycombinator.com/companies/result"
+      }
+    ]
+  },
+  {
+    "name": "MySivi",
+    "domain": "mysivi.ai",
+    "sector": "edtech",
+    "city": "Bengaluru",
+    "description": "",
+    "whyWorkHere": "",
+    "sourceUrl": "https://www.ycombinator.com/companies/mysivi",
+    "founders": [
+      {
+        "name": "Akshay Sanghai",
+        "role": "Founder/CEO",
+        "education": [],
+        "pastCompanies": [],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ycombinator.com/companies/mysivi"
+      },
+      {
+        "name": "Shivam Gupta",
+        "role": "Founder",
+        "education": [],
+        "pastCompanies": [],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ycombinator.com/companies/mysivi"
+      },
+      {
+        "name": "Anoop Jaiswal",
+        "role": "Founder",
+        "education": [
+          "NIT Jamshedpur"
+        ],
+        "pastCompanies": [
+          "Kredily"
+        ],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ycombinator.com/companies/mysivi"
+      }
+    ]
+  },
+  {
+    "name": "Retape",
+    "domain": "retape.ai",
+    "sector": "ai",
+    "city": "Bengaluru",
+    "description": "",
+    "whyWorkHere": "",
+    "sourceUrl": "https://www.ycombinator.com/companies/retape",
+    "founders": [
+      {
+        "name": "Sahil Singla",
+        "role": "Founder",
+        "education": [
+          "BITS Pilani"
+        ],
+        "pastCompanies": [
+          "Apple",
+          "Salesforce"
+        ],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ycombinator.com/companies/retape"
+      },
+      {
+        "name": "Ankit Goyal",
+        "role": "Founder",
+        "education": [
+          "IIT Bombay"
+        ],
+        "pastCompanies": [
+          "Quadeye"
+        ],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ycombinator.com/companies/retape"
+      },
+      {
+        "name": "Shubham Rana",
+        "role": "Founder",
+        "education": [
+          "IISc",
+          "IIM Kozhikode"
+        ],
+        "pastCompanies": [],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ycombinator.com/companies/retape"
+      }
+    ]
+  },
+  {
+    "name": "Ivy Homes",
+    "domain": "ivy.homes",
+    "sector": "proptech",
+    "city": "Bengaluru",
+    "description": "",
+    "whyWorkHere": "",
+    "sourceUrl": "https://www.ycombinator.com/companies/ivy-homes",
+    "founders": [
+      {
+        "name": "Pritam Thakur",
+        "role": "Founder",
+        "education": [],
+        "pastCompanies": [
+          "ShareChat",
+          "Rocket Internet"
+        ],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ycombinator.com/companies/ivy-homes"
+      }
+    ]
+  },
+  {
+    "name": "Volopay",
+    "domain": "volopay.com",
+    "sector": "fintech",
+    "city": "Bengaluru",
+    "description": "",
+    "whyWorkHere": "",
+    "sourceUrl": "https://www.ycombinator.com/companies/volopay",
+    "founders": [
+      {
+        "name": "Rajith Shaji",
+        "role": "Founder & CEO",
+        "education": [],
+        "pastCompanies": [
+          "MatchMove",
+          "MoneySmart",
+          "BankBazaar"
+        ],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ycombinator.com/companies/volopay"
+      },
+      {
+        "name": "Rajesh Raikwar",
+        "role": "Founder",
+        "education": [],
+        "pastCompanies": [
+          "MoneySmart"
+        ],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ycombinator.com/companies/volopay"
+      }
+    ]
+  },
+  {
+    "name": "Razorpay",
+    "domain": "razorpay.com",
+    "sector": "fintech",
+    "stage": "series-b+",
+    "city": "Bengaluru",
+    "description": "",
+    "whyWorkHere": "",
+    "sourceUrl": "https://www.ycombinator.com/companies/razorpay",
+    "founders": [
+      {
+        "name": "Harshil Mathur",
+        "role": "Founder/CEO",
+        "education": [],
+        "pastCompanies": [],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ycombinator.com/companies/razorpay"
+      },
+      {
+        "name": "Shashank Kumar",
+        "role": "Founder",
+        "education": [],
+        "pastCompanies": [],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ycombinator.com/companies/razorpay"
+      }
+    ]
+  },
+  {
+    "name": "Karbon Card",
+    "domain": "karboncard.com",
+    "sector": "fintech",
+    "city": "Bengaluru",
+    "description": "",
+    "whyWorkHere": "",
+    "sourceUrl": "https://www.ycombinator.com/companies/karbon-card",
+    "founders": [
+      {
+        "name": "Pei-fu Hsieh",
+        "role": "Founder",
+        "education": [],
+        "pastCompanies": [
+          "Kleiner Perkins",
+          "01VC",
+          "McKinsey",
+          "Rocket Internet"
+        ],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ycombinator.com/companies/karbon-card"
+      }
+    ]
+  },
+  {
+    "name": "5C Network",
+    "domain": "5cnetwork.com",
+    "sector": "healthtech",
+    "city": "Bengaluru",
+    "description": "",
+    "whyWorkHere": "",
+    "sourceUrl": "https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=143; https://www.5cnetwork.com/about",
+    "founders": [
+      {
+        "name": "Kalyanasundaram Sivasailam",
+        "role": "Founder and CEO",
+        "education": [],
+        "pastCompanies": [],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=143; https://www.5cnetwork.com/about"
+      }
+    ]
+  },
+  {
+    "name": "Agnikul Cosmos",
+    "domain": "agnikul.in",
+    "sector": "spacetech",
+    "description": "",
+    "whyWorkHere": "",
+    "sourceUrl": "https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=143",
+    "founders": [
+      {
+        "name": "Srinath Ravichandran",
+        "role": "Co-founder & CEO",
+        "education": [],
+        "pastCompanies": [],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=143"
+      },
+      {
+        "name": "Syed Peer Mohamed Shah Khadri",
+        "role": "Co-founder & COO",
+        "education": [],
+        "pastCompanies": [],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=143"
+      }
+    ]
+  },
+  {
+    "name": "Agnit Semiconductors",
+    "domain": "agnitsemi.com",
+    "sector": "semiconductor",
+    "description": "",
+    "whyWorkHere": "",
+    "sourceUrl": "https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=143",
+    "founders": [
+      {
+        "name": "Hareesh Chandrasekar",
+        "role": "CEO & Co-founder",
+        "education": [],
+        "pastCompanies": [],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=143"
+      },
+      {
+        "name": "Digbijoy Nath",
+        "role": "CTO & Co-founder",
+        "education": [],
+        "pastCompanies": [],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=143"
+      }
+    ]
+  },
+  {
+    "name": "Ahammune Biosciences",
+    "domain": "ahammune.com",
+    "sector": "biotech",
+    "city": "Pune",
+    "description": "",
+    "whyWorkHere": "",
+    "sourceUrl": "https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=143; https://in.linkedin.com/company/ahammune-biosciences-pvt-ltd",
+    "founders": [
+      {
+        "name": "Parul Ganju",
+        "role": "Co-founder & CEO",
+        "education": [],
+        "pastCompanies": [],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=143; https://in.linkedin.com/company/ahammune-biosciences-pvt-ltd"
+      }
+    ]
+  },
+  {
+    "name": "Algorithmic Biologics",
+    "domain": "algorithmicbiologics.com",
+    "sector": "biotech",
+    "description": "",
+    "whyWorkHere": "",
+    "sourceUrl": "https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=143",
+    "founders": [
+      {
+        "name": "Manoj Gopalkrishnan",
+        "role": "CEO and Founder",
+        "education": [],
+        "pastCompanies": [],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=143"
+      }
+    ]
+  },
+  {
+    "name": "Ananant Systems",
+    "domain": "ananantsys.com",
+    "sector": "semiconductor",
+    "description": "",
+    "whyWorkHere": "",
+    "sourceUrl": "https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=143",
+    "founders": [
+      {
+        "name": "Chitranjan Kumar Singh",
+        "role": "Founder & CTO",
+        "education": [],
+        "pastCompanies": [],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=143"
+      }
+    ]
+  },
+  {
+    "name": "Astrome Technologies",
+    "domain": "astrome.co",
+    "sector": "telecom",
+    "city": "Bengaluru",
+    "description": "",
+    "whyWorkHere": "",
+    "sourceUrl": "https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=143; https://tdb.gov.in/sites/default/files/2025-03/ar-2022-2023-final_compressed.pdf#page=179",
+    "founders": [
+      {
+        "name": "Prasad HL Bhat",
+        "role": "CTO and Co-founder",
+        "education": [],
+        "pastCompanies": [],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=143; https://tdb.gov.in/sites/default/files/2025-03/ar-2022-2023-final_compressed.pdf#page=179"
+      }
+    ]
+  },
+  {
+    "name": "BacAlt BioSciences",
+    "domain": "bacalt.bio",
+    "sector": "biotech",
+    "description": "",
+    "whyWorkHere": "",
+    "sourceUrl": "https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=143",
+    "founders": [
+      {
+        "name": "Shruti Kutmutia",
+        "role": "Co-founder & CEO",
+        "education": [],
+        "pastCompanies": [],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=143"
+      },
+      {
+        "name": "Pranav Nair",
+        "role": "Co-founder",
+        "education": [],
+        "pastCompanies": [],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=143"
+      }
+    ]
+  },
+  {
+    "name": "Bellatrix Aerospace",
+    "domain": "bellatrix.aero",
+    "sector": "spacetech",
+    "description": "",
+    "whyWorkHere": "",
+    "sourceUrl": "https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=143",
+    "founders": [
+      {
+        "name": "Yashas Karanam",
+        "role": "Co-founder & COO",
+        "education": [],
+        "pastCompanies": [],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=143"
+      },
+      {
+        "name": "Rohan Ganapathy",
+        "role": "Co-founder, CEO and CTO",
+        "education": [],
+        "pastCompanies": [],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=143"
+      }
+    ]
+  },
+  {
+    "name": "BigEndian Semiconductors",
+    "domain": "bigendiansemi.com",
+    "sector": "semiconductor",
+    "description": "",
+    "whyWorkHere": "",
+    "sourceUrl": "https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=143",
+    "founders": [
+      {
+        "name": "Kanagaraju P",
+        "role": "Co-founder",
+        "education": [],
+        "pastCompanies": [],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=143"
+      }
+    ]
+  },
+  {
+    "name": "Chara Technologies",
+    "domain": "chara.co.in",
+    "sector": "cleantech",
+    "description": "",
+    "whyWorkHere": "",
+    "sourceUrl": "https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=143",
+    "founders": [
+      {
+        "name": "Bhaktha Ram Keshavachar",
+        "role": "Founder & CEO",
+        "education": [],
+        "pastCompanies": [],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=143"
+      }
+    ]
+  },
+  {
+    "name": "Curium Life Tech",
+    "domain": "curium.life",
+    "sector": "healthtech",
+    "description": "",
+    "whyWorkHere": "",
+    "sourceUrl": "https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=143",
+    "founders": [
+      {
+        "name": "Vinayak Sitaraman Rengan",
+        "role": "CEO & Surgeon Founder",
+        "education": [],
+        "pastCompanies": [],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=143"
+      }
+    ]
+  },
+  {
+    "name": "Dheya Engineering Technologies",
+    "domain": "dheyatech.com",
+    "sector": "engineering",
+    "description": "",
+    "whyWorkHere": "",
+    "sourceUrl": "https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=143",
+    "founders": [
+      {
+        "name": "Gurushankara Karle Chandregowda",
+        "role": "Founder and CEO",
+        "education": [],
+        "pastCompanies": [],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=143"
+      },
+      {
+        "name": "Abhinav Alva",
+        "role": "Founder and CTO",
+        "education": [],
+        "pastCompanies": [],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=143"
+      }
+    ]
+  },
+  {
+    "name": "East Ocyon Bio",
+    "domain": "eastocyonbio.com",
+    "sector": "biotech",
+    "city": "Gurugram",
+    "description": "",
+    "whyWorkHere": "",
+    "sourceUrl": "https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=143; https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=45; https://eastocyonbio.com/contact/",
+    "founders": [
+      {
+        "name": "Renu Kundu",
+        "role": "Director & Co-founder",
+        "education": [
+          "Gujarat University",
+          "PG Institute of Dental Science"
+        ],
+        "pastCompanies": [],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=143; https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=45; https://eastocyonbio.com/contact/"
+      },
+      {
+        "name": "Dinesh Kundu",
+        "role": "CEO & Co-founder",
+        "education": [
+          "ISB",
+          "Armed Forces Medical College"
+        ],
+        "pastCompanies": [],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=143; https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=45; https://eastocyonbio.com/contact/"
+      }
+    ]
+  },
+  {
+    "name": "EON Space Labs",
+    "domain": "eonspacelabs.com",
+    "sector": "spacetech",
+    "city": "Hyderabad",
+    "description": "",
+    "whyWorkHere": "",
+    "sourceUrl": "https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=143; https://respark.iitm.ac.in/EON-Space-Labs",
+    "founders": [
+      {
+        "name": "Sanjay Kumar",
+        "role": "Co-founder",
+        "education": [
+          "IIT Madras",
+          "IIST"
+        ],
+        "pastCompanies": [
+          "L.V. Prasad Eye Institute",
+          "University of Rochester Medical Center"
+        ],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=143; https://respark.iitm.ac.in/EON-Space-Labs"
+      },
+      {
+        "name": "Punit Badeka",
+        "role": "Co-founder",
+        "education": [
+          "SGSITS Indore"
+        ],
+        "pastCompanies": [],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=143; https://respark.iitm.ac.in/EON-Space-Labs"
+      }
+    ]
+  },
+  {
+    "name": "Ethereal Machines",
+    "domain": "etherealmachines.com",
+    "sector": "manufacturing",
+    "description": "",
+    "whyWorkHere": "",
+    "sourceUrl": "https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=143",
+    "founders": [
+      {
+        "name": "Kaushik Mudda",
+        "role": "Co-founder & CEO",
+        "education": [],
+        "pastCompanies": [],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=143"
+      }
+    ]
+  },
+  {
+    "name": "Eyestem Research",
+    "domain": "eyestem.com",
+    "sector": "biotech",
+    "description": "",
+    "whyWorkHere": "",
+    "sourceUrl": "https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=143; https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=46",
+    "founders": [
+      {
+        "name": "Rajani Ravindra Battu",
+        "role": "Co-founder & Chief Medical Officer",
+        "education": [
+          "Maastricht University",
+          "Bangalore Medical College",
+          "St. John’s Medical College"
+        ],
+        "pastCompanies": [],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=143; https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=46"
+      },
+      {
+        "name": "Rajarshi Pal",
+        "role": "Co-founder & Chief Scientist",
+        "education": [
+          "Manipal Academy of Higher Education",
+          "University of Calcutta"
+        ],
+        "pastCompanies": [],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=143; https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=46"
+      }
+    ]
+  },
+  {
+    "name": "Fermbox Bio",
+    "domain": "fermbox.bio",
+    "sector": "biotech",
+    "description": "",
+    "whyWorkHere": "",
+    "sourceUrl": "https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=143; https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=47",
+    "founders": [
+      {
+        "name": "Subramani Ramachandrappa",
+        "role": "Founder & Managing Director",
+        "education": [
+          "ISB"
+        ],
+        "pastCompanies": [
+          "Richcore Lifesciences"
+        ],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=143; https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=47"
+      }
+    ]
+  },
+  {
+    "name": "GalaxEye",
+    "domain": "galaxeye.space",
+    "sector": "spacetech",
+    "description": "",
+    "whyWorkHere": "",
+    "sourceUrl": "https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=143",
+    "founders": [
+      {
+        "name": "Kishan Thakkar",
+        "role": "Co-founder & VP Engineering",
+        "education": [],
+        "pastCompanies": [],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=143"
+      }
+    ]
+  },
+  {
+    "name": "Gudlyf Mobility",
+    "domain": "gudlyfmobility.com",
+    "sector": "mobility",
+    "description": "",
+    "whyWorkHere": "",
+    "sourceUrl": "https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=143",
+    "founders": [
+      {
+        "name": "Ajeet Babu",
+        "role": "Founder & CEO",
+        "education": [],
+        "pastCompanies": [],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=143"
+      },
+      {
+        "name": "K C Vora",
+        "role": "Co-founder & CMO",
+        "education": [],
+        "pastCompanies": [],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=143"
+      }
+    ]
+  },
+  {
+    "name": "Gurutvaa Systems",
+    "domain": "gurutvaa.com",
+    "sector": "engineering",
+    "description": "",
+    "whyWorkHere": "",
+    "sourceUrl": "https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=143",
+    "founders": [
+      {
+        "name": "Harshad Shivshankar Dave",
+        "role": "Co-founder & CEO",
+        "education": [],
+        "pastCompanies": [],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=143"
+      },
+      {
+        "name": "Sonika Dave",
+        "role": "Co-founder & Executive Director",
+        "education": [],
+        "pastCompanies": [],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=143"
+      }
+    ]
+  },
+  {
+    "name": "ImmunoACT",
+    "domain": "immunoact.com",
+    "sector": "biotech",
+    "city": "Navi Mumbai",
+    "description": "",
+    "whyWorkHere": "",
+    "sourceUrl": "https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=143; https://in.linkedin.com/company/immunoact",
+    "founders": [
+      {
+        "name": "Rahul Purwar",
+        "role": "Founder & Chairman",
+        "education": [],
+        "pastCompanies": [],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=143; https://in.linkedin.com/company/immunoact"
+      },
+      {
+        "name": "Shirish Arya",
+        "role": "Co-founder",
+        "education": [],
+        "pastCompanies": [],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=143; https://in.linkedin.com/company/immunoact"
+      }
+    ]
+  },
+  {
+    "name": "Janitri Innovations",
+    "domain": "janitri.in",
+    "sector": "healthtech",
+    "description": "",
+    "whyWorkHere": "",
+    "sourceUrl": "https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=143",
+    "founders": [
+      {
+        "name": "Arun Agarwal",
+        "role": "Founder & CEO",
+        "education": [],
+        "pastCompanies": [],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=143"
+      }
+    ]
+  },
+  {
+    "name": "Manastu Space",
+    "domain": "manastuspace.com",
+    "sector": "spacetech",
+    "description": "",
+    "whyWorkHere": "",
+    "sourceUrl": "https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=143",
+    "founders": [
+      {
+        "name": "Tushar Jadhav",
+        "role": "Founder & CEO",
+        "education": [],
+        "pastCompanies": [],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=143"
+      },
+      {
+        "name": "Ashtesh Kumar",
+        "role": "Founder & CTO",
+        "education": [],
+        "pastCompanies": [],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=143"
+      }
+    ]
+  },
+  {
+    "name": "Marbles Health",
+    "domain": "marbles.health",
+    "sector": "healthtech",
+    "description": "",
+    "whyWorkHere": "",
+    "sourceUrl": "https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=143",
+    "founders": [
+      {
+        "name": "Lakshay Sahni",
+        "role": "Founder",
+        "education": [],
+        "pastCompanies": [],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=143"
+      },
+      {
+        "name": "Ramya Yellapragada",
+        "role": "Founder",
+        "education": [],
+        "pastCompanies": [],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=143"
+      }
+    ]
+  },
+  {
+    "name": "Morphing Machines",
+    "domain": "morphing.in",
+    "sector": "semiconductor",
+    "city": "Bengaluru",
+    "description": "",
+    "whyWorkHere": "",
+    "sourceUrl": "https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=143; https://www.morphing.in/about",
+    "founders": [
+      {
+        "name": "Deepak Shapeti",
+        "role": "Co-founder & CEO",
+        "education": [],
+        "pastCompanies": [],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=143; https://www.morphing.in/about"
+      }
+    ]
+  },
+  {
+    "name": "Niqo Robotics",
+    "domain": "niqorobotics.com",
+    "sector": "robotics",
+    "description": "",
+    "whyWorkHere": "",
+    "sourceUrl": "https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=143; https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=38",
+    "founders": [
+      {
+        "name": "Jaisimha Rao",
+        "role": "Founder",
+        "education": [
+          "Carnegie Mellon University"
+        ],
+        "pastCompanies": [],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=143; https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=38"
+      }
+    ]
+  },
+  {
+    "name": "Niramai",
+    "domain": "niramai.com",
+    "sector": "healthtech",
+    "description": "",
+    "whyWorkHere": "",
+    "sourceUrl": "https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=143",
+    "founders": [
+      {
+        "name": "Geetha Manjunath",
+        "role": "Founder & CEO",
+        "education": [],
+        "pastCompanies": [],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=143"
+      }
+    ]
+  },
+  {
+    "name": "Noccarc Robotics",
+    "domain": "noccarc.com",
+    "sector": "healthtech",
+    "description": "",
+    "whyWorkHere": "",
+    "sourceUrl": "https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=143",
+    "founders": [
+      {
+        "name": "Nikhil Kurele",
+        "role": "Co-founder & CEO",
+        "education": [],
+        "pastCompanies": [],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=143"
+      },
+      {
+        "name": "Tushar Agarwal",
+        "role": "Co-founder & CTO",
+        "education": [],
+        "pastCompanies": [],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=143"
+      }
+    ]
+  },
+  {
+    "name": "Quanfluence",
+    "domain": "quanfluence.com",
+    "sector": "quantum",
+    "description": "",
+    "whyWorkHere": "",
+    "sourceUrl": "https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=143; https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=31",
+    "founders": [
+      {
+        "name": "Aditi Vaidya",
+        "role": "Co-founder",
+        "education": [
+          "Pune University"
+        ],
+        "pastCompanies": [],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=143; https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=31"
+      },
+      {
+        "name": "Biman Chattopadhyay",
+        "role": "CTO & Co-founder",
+        "education": [
+          "Jadavpur University"
+        ],
+        "pastCompanies": [],
+        "skills": [],
+        "interests": [],
+        "sourceUrl": "https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=143; https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=31"
+      }
+    ]
+  }
+]

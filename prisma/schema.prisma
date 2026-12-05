@@ -1,0 +1,100 @@
+// Prisma schema for proofr-outreach (PostgreSQL / Neon)
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider  = "postgresql"
+  url       = env("DATABASE_URL")
+  directUrl = env("DIRECT_URL")
+}
+
+enum EmailStatus {
+  UNVERIFIED
+  VALID
+  RISKY
+  INVALID
+  UNKNOWN
+}
+
+enum OutreachStatus {
+  DRAFTED
+  SENT
+  REPLIED
+  FOLLOW_UP
+  CLOSED
+}
+
+model Startup {
+  id          String    @id @default(cuid())
+  name        String
+  domain      String    @unique
+  sector      String
+  stage       String?
+  city        String?
+  website     String?
+  description String
+  whyWorkHere String
+  sourceUrl   String
+  founders    Founder[]
+  createdAt   DateTime  @default(now())
+}
+
+model Founder {
+  id            String      @id @default(cuid())
+  startupId     String
+  startup       Startup     @relation(fields: [startupId], references: [id], onDelete: Cascade)
+  name          String
+  role          String
+  education     String[]
+  pastCompanies String[]
+  skills        String[]
+  interests     String[]
+  city          String?
+  bio           String?
+  sourceUrl     String
+  email         String?
+  emailStatus   EmailStatus @default(UNVERIFIED)
+  emailMethod   String?
+  outreaches    Outreach[]
+  createdAt     DateTime    @default(now())
+
+  @@index([startupId])
+}
+
+model AppUser {
+  id            String     @id @default(cuid())
+  sessionId     String     @unique
+  name          String?
+  email         String?
+  education     String[]
+  pastCompanies String[]
+  skills        String[]
+  interests     String[]
+  city          String?
+  testSendCount Int        @default(0)
+  testSendDate  String?
+  outreaches    Outreach[]
+  createdAt     DateTime   @default(now())
+}
+
+model Outreach {
+  id           String         @id @default(cuid())
+  userId       String
+  user         AppUser        @relation(fields: [userId], references: [id], onDelete: Cascade)
+  founderId    String
+  founder      Founder        @relation(fields: [founderId], references: [id], onDelete: Cascade)
+  matchScore   Int
+  matchReasons String[]
+  subject      String
+  body         String
+  status       OutreachStatus @default(DRAFTED)
+  sentAt       DateTime?
+  repliedAt    DateTime?
+  createdAt    DateTime       @default(now())
+  updatedAt    DateTime       @updatedAt
+
+  @@unique([userId, founderId])
+  @@index([userId])
+}
