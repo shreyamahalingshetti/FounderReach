@@ -8,6 +8,7 @@ export interface EmailTemplateUser {
   name?: string | null;
   education: string[];
   pastCompanies: string[];
+  skills?: string[];
 }
 
 export interface EmailTemplateFounder {
@@ -127,6 +128,46 @@ function buildOpeningLine(
     ],
     seed,
     1
+  );
+}
+
+function getTopSkills(skills?: string[]): string[] {
+  if (!Array.isArray(skills) || skills.length === 0) return [];
+  const seen = new Set<string>();
+  const top: string[] = [];
+
+  for (const raw of skills) {
+    if (typeof raw !== "string") continue;
+    const trimmed = raw.trim();
+    if (!trimmed) continue;
+    const key = trimmed.toLowerCase();
+    if (seen.has(key)) continue;
+    seen.add(key);
+    top.push(trimmed);
+    if (top.length >= 3) break;
+  }
+
+  return top;
+}
+
+function formatSkillList(skills: string[]): string {
+  if (skills.length === 0) return "";
+  if (skills.length === 1) return skills[0];
+  if (skills.length === 2) return `${skills[0]} and ${skills[1]}`;
+  return `${skills.slice(0, -1).join(", ")} and ${skills[skills.length - 1]}`;
+}
+
+function buildSkillsLine(skills: string[], seed: number): string {
+  const list = formatSkillList(skills);
+  if (!list) return "";
+  return pickVariant(
+    [
+      `I mostly build with ${list}.`,
+      `I primarily work with ${list}.`,
+      `My core skills include ${list}.`,
+    ],
+    seed,
+    7
   );
 }
 
@@ -294,12 +335,14 @@ export function buildEmail(input: BuildEmailInput): BuildEmailResult {
     0
   );
 
-  const factsUsed = input.reasons
+  let reasonFacts = input.reasons
     .map((r) => r.trim())
     .filter(Boolean)
     .slice(0, 2);
 
-  const openingLine = buildOpeningLine(factsUsed, input.startup, seed);
+  const topSkills = getTopSkills(input.user.skills);
+  let skillsLine = buildSkillsLine(topSkills, seed);
+
   const introLine = buildIntroLine(input.user, userName, seed);
   const askLine = buildAskLine(input.intent, input.startup, seed);
   const closeLine = pickVariant(
@@ -317,18 +360,53 @@ export function buildEmail(input: BuildEmailInput): BuildEmailResult {
     6
   );
 
+  const composeBody = (
+    reasonsForBody: string[],
+    skillsForBody: string,
+    introForBody: string
+  ) => {
+    const openingLine = buildOpeningLine(reasonsForBody, input.startup, seed);
+    const introParagraph = skillsForBody
+      ? `${openingLine} ${introForBody} ${skillsForBody}`
+      : `${openingLine} ${introForBody}`;
+
+    return [
+      greeting,
+      "",
+      introParagraph,
+      "",
+      askLine,
+      "",
+      closeLine,
+      "",
+      signOff,
+    ].join("\n");
+  };
+
+  let body = composeBody(reasonFacts, skillsLine, introLine);
+
+  // Enforce <120 words: drop the skills line first if over
+  if (countWords(body) >= 120 && skillsLine) {
+    skillsLine = "";
+    body = composeBody(reasonFacts, skillsLine, introLine);
+  }
+
+  while (countWords(body) >= 120 && reasonFacts.length > 0) {
+    reasonFacts = reasonFacts.slice(0, -1);
+    body = composeBody(reasonFacts, skillsLine, introLine);
+  }
+
+  if (countWords(body) >= 120) {
+    const shortIntro = buildIntroLine(
+      { ...input.user, education: [], pastCompanies: [] },
+      userName,
+      seed
+    );
+    body = composeBody(reasonFacts, skillsLine, shortIntro);
+  }
+
+  const factsUsed = skillsLine ? [...reasonFacts, skillsLine] : [...reasonFacts];
   const subject = buildSubject(input.intent, userName, input.startup, seed);
-  const body = [
-    greeting,
-    "",
-    `${openingLine} ${introLine}`,
-    "",
-    askLine,
-    "",
-    closeLine,
-    "",
-    signOff,
-  ].join("\n");
 
   return {
     subject,

@@ -25,7 +25,18 @@ const userA = {
   name: "Aarav Mehta",
   education: ["IIT Madras"],
   pastCompanies: ["Razorpay"],
+  skills: ["React", "Node.js", "PostgreSQL", "Docker", "AWS"],
 };
+
+const SKILL_LINE_PREFIXES = [
+  "I mostly build with ",
+  "I primarily work with ",
+  "My core skills include ",
+] as const;
+
+function isSkillsLine(text: string): boolean {
+  return SKILL_LINE_PREFIXES.some((prefix) => text.startsWith(prefix));
+}
 
 const founder1 = {
   id: "founder-1",
@@ -66,10 +77,34 @@ for (const intent of ["chat", "roles", "advice"] as EmailIntent[]) {
   assert(!res.error, `Unexpected error for intent ${intent}`);
   if (res.error || !res.body || !res.subject || !res.factsUsed) continue;
 
+  const skillFacts = res.factsUsed.filter(isSkillsLine);
+  assert(
+    skillFacts.length === 1,
+    `Expected exactly 1 skills line in factsUsed for ${intent}, got ${skillFacts.length}`
+  );
+  const skillFact = skillFacts[0];
+  assert(
+    res.body.includes(skillFact),
+    `Expected body to include skills line "${skillFact}"`
+  );
+  assert(
+    skillFact.includes("React") &&
+      skillFact.includes("Node.js") &&
+      skillFact.includes("PostgreSQL"),
+    `Expected top 3 skills in "${skillFact}"`
+  );
+  assert(
+    !res.body.includes("Docker") &&
+      !res.body.includes("AWS") &&
+      !skillFact.includes("Docker") &&
+      !skillFact.includes("AWS"),
+    `Expected at most 3 skills, found 4th/5th skill in draft for ${intent}`
+  );
+
   for (const used of res.factsUsed) {
     assert(
-      reasons.includes(used),
-      `factsUsed entry "${used}" not found in input reasons`
+      reasons.includes(used) || used === skillFact,
+      `factsUsed entry "${used}" not found in input reasons or skills line`
     );
   }
 
@@ -151,6 +186,159 @@ if (minimalUserDraft.body) {
   assert(
     !/studied at\s*[.,;]|worked at\s*[.,;]/i.test(minimalUserDraft.body),
     "Minimal user draft had empty-fact sentence"
+  );
+  assert(
+    !SKILL_LINE_PREFIXES.some((prefix) => minimalUserDraft.body!.includes(prefix)),
+    "Minimal user without skills should not include a skills line"
+  );
+  assert(
+    !(minimalUserDraft.factsUsed ?? []).some(isSkillsLine),
+    "Minimal user without skills should not include a skills line in factsUsed"
+  );
+}
+
+// 4b: Skills line only appears when user has skills, caps at 3 in order, uses 3 variants, and drops first if >= 120 words
+{
+  const noSkillsWithSkillReason = buildEmail({
+    user: {
+      id: "user-no-skills",
+      name: "Meera Nair",
+      education: ["NIT Trichy"],
+      pastCompanies: [],
+      skills: [],
+    },
+    founder: founder1,
+    startup: startup1,
+    reasons: ["Both based in Bengaluru"],
+    intent: "chat",
+  });
+  assert(!noSkillsWithSkillReason.error, "No-skills user failed");
+  assert(
+    !SKILL_LINE_PREFIXES.some((p) => noSkillsWithSkillReason.body?.includes(p)),
+    "User with empty skills array should not get a skills line"
+  );
+  assert(
+    !(noSkillsWithSkillReason.factsUsed ?? []).some(isSkillsLine),
+    "User with empty skills array should not get a skills line in factsUsed"
+  );
+
+  const oneSkill = buildEmail({
+    user: {
+      id: "user-1-skill",
+      name: "Meera Nair",
+      education: [],
+      pastCompanies: [],
+      skills: ["TypeScript"],
+    },
+    founder: founder1,
+    startup: startup1,
+    reasons: [],
+    intent: "chat",
+  });
+  assert(
+    oneSkill.body?.includes("TypeScript.") ?? false,
+    "Expected single skill formatted cleanly"
+  );
+
+  const twoSkills = buildEmail({
+    user: {
+      id: "user-2-skills",
+      name: "Meera Nair",
+      education: [],
+      pastCompanies: [],
+      skills: ["TypeScript", "GraphQL"],
+    },
+    founder: founder1,
+    startup: startup1,
+    reasons: [],
+    intent: "chat",
+  });
+  assert(
+    twoSkills.body?.includes("TypeScript and GraphQL.") ?? false,
+    "Expected two skills joined with 'and'"
+  );
+
+  const seenSkillPhrasings = new Set<string>();
+  for (let i = 0; i < 12; i++) {
+    const res = buildEmail({
+      user: userA,
+      founder: { id: `skill-variant-${i}`, name: "Riya Sen" },
+      startup: startup2,
+      reasons: [],
+      intent: "chat",
+    });
+    const usedSkill = (res.factsUsed ?? []).find(isSkillsLine);
+    assert(Boolean(usedSkill), `Expected skills line in factsUsed for variant ${i}`);
+    if (usedSkill) {
+      const prefix = SKILL_LINE_PREFIXES.find((p) => usedSkill.startsWith(p));
+      if (prefix) seenSkillPhrasings.add(prefix);
+    }
+  }
+  assert(
+    seenSkillPhrasings.size === 3,
+    `Expected all 3 skills phrasing variants across hashes, saw ${seenSkillPhrasings.size}`
+  );
+
+  // Word-limit test: long reasons + edu + companies push draft over 120 words ONLY when skills line is present
+  const longUser = {
+    id: "user-long",
+    name: "Vikramaditya Subramanian",
+    education: [
+      "Indian Institute of Technology Madras Department of Computer Science",
+      "Stanford Graduate School of Business Management",
+    ],
+    pastCompanies: [
+      "Amazon Web Services Cloud Infrastructure",
+      "Microsoft Research Systems Engineering",
+    ],
+    skills: [
+      "Distributed Systems Architecture",
+      "Large Language Models",
+      "Kubernetes Infrastructure",
+    ],
+  };
+  const longReasons = [
+    "Both studied at Indian Institute of Technology Madras Department of Computer Science and Stanford Graduate School of Business Management",
+    "Both worked at Amazon Web Services Cloud Infrastructure and Microsoft Research Systems Engineering",
+  ];
+  const longStartup = {
+    name: "Enterprise Cloud Infrastructure Systems",
+    sector: "enterprise developer infrastructure",
+  };
+  const baseWithoutSkills = buildEmail({
+    user: { ...longUser, skills: [] },
+    founder: { id: "founder-long", name: "Siddharth Iyer" },
+    startup: longStartup,
+    reasons: longReasons,
+    intent: "roles",
+  });
+  const withLongSkills = buildEmail({
+    user: longUser,
+    founder: { id: "founder-long", name: "Siddharth Iyer" },
+    startup: longStartup,
+    reasons: longReasons,
+    intent: "roles",
+  });
+  assert(
+    Boolean(baseWithoutSkills.body && withLongSkills.body),
+    "Long draft failed to build"
+  );
+  assert(
+    countWords(baseWithoutSkills.body!) < 120,
+    `Expected base long draft to be <120 words, got ${countWords(baseWithoutSkills.body!)}`
+  );
+  assert(
+    countWords(withLongSkills.body!) < 120,
+    `Expected long draft with skills to stay <120 words, got ${countWords(withLongSkills.body!)}`
+  );
+  assert(
+    !SKILL_LINE_PREFIXES.some((p) => withLongSkills.body!.includes(p)) &&
+      !(withLongSkills.factsUsed ?? []).some(isSkillsLine),
+    "Expected skills line to be dropped first when adding it pushes draft >= 120 words"
+  );
+  assert(
+    (withLongSkills.factsUsed ?? []).length === 2,
+    "Expected original 2 reasons to remain in factsUsed when skills line is dropped"
   );
 }
 
