@@ -42,15 +42,46 @@ interface FounderProfileResponse {
   } | null;
 }
 
-function ChipSection({ label, items }: { label: string; items: string[] }) {
+function buildFallbackDescription(startup: StartupDetail): string | null {
+  const name = startup.name.trim();
+  if (!name) return null;
+  const sector = startup.sector.trim();
+  const city = startup.city?.trim() ?? "";
+
+  const subject = sector
+    ? `${name} is a ${sector} startup`
+    : `${name} is a startup`;
+  const location = city ? ` based in ${city}` : "";
+  return `${subject}${location}.`;
+}
+
+function getWebsiteFromDomain(domain: string): string | null {
+  const cleaned = domain.trim().replace(/^https?:\/\//i, "");
+  return cleaned ? `https://${cleaned}` : null;
+}
+
+function ChipSection({
+  label,
+  items,
+  showEmptyFallback = false,
+}: {
+  label: string;
+  items: string[];
+  showEmptyFallback?: boolean;
+}) {
+  const cleanItems = items.map((item) => item.trim()).filter(Boolean);
+  if (cleanItems.length === 0 && !showEmptyFallback) {
+    return null;
+  }
+
   return (
     <div className="space-y-1.5">
       <h3 className="text-xs font-medium uppercase tracking-wider text-zinc-500">
         {label}
       </h3>
-      {items.length > 0 ? (
+      {cleanItems.length > 0 ? (
         <div className="flex flex-wrap gap-1.5">
-          {items.map((item, idx) => (
+          {cleanItems.map((item, idx) => (
             <span
               key={`${item}-${idx}`}
               className="rounded-full border border-zinc-200 bg-zinc-100 px-2.5 py-0.5 text-xs text-zinc-800"
@@ -221,8 +252,18 @@ function FounderPageContent() {
           >
             {error}
           </div>
-        ) : data ? (
-          <>
+        ) : data ? (() => {
+          const founderCity =
+            data.founder.city?.trim() || data.startup.city?.trim() || "";
+          const founderBio = data.founder.bio?.trim() || "";
+          const aboutDescription =
+            data.startup.description.trim() ||
+            buildFallbackDescription(data.startup);
+          const websiteUrl = getWebsiteFromDomain(data.startup.domain);
+          const whyWorkHere = data.startup.whyWorkHere.trim();
+
+          return (
+            <>
             {error && (
               <div
                 role="alert"
@@ -258,15 +299,17 @@ function FounderPageContent() {
               </div>
 
               <div className="mt-4 flex flex-wrap gap-2">
-                <span className="rounded-full border border-zinc-200 bg-zinc-50 px-2.5 py-0.5 text-xs font-medium text-zinc-700">
-                  {data.startup.sector}
-                </span>
-                {data.startup.stage && (
+                {data.startup.sector.trim() && (
+                  <span className="rounded-full border border-zinc-200 bg-zinc-50 px-2.5 py-0.5 text-xs font-medium text-zinc-700">
+                    {data.startup.sector}
+                  </span>
+                )}
+                {data.startup.stage?.trim() && (
                   <span className="rounded-full border border-zinc-200 bg-zinc-50 px-2.5 py-0.5 text-xs font-medium text-zinc-700">
                     {data.startup.stage}
                   </span>
                 )}
-                {data.startup.city && (
+                {data.startup.city?.trim() && (
                   <span className="rounded-full border border-zinc-200 bg-zinc-50 px-2.5 py-0.5 text-xs text-zinc-600">
                     {data.startup.city}
                   </span>
@@ -300,10 +343,12 @@ function FounderPageContent() {
                 <ChipSection
                   label="Education"
                   items={data.founder.education}
+                  showEmptyFallback
                 />
                 <ChipSection
                   label="Past companies"
                   items={data.founder.pastCompanies}
+                  showEmptyFallback
                 />
                 <ChipSection label="Skills" items={data.founder.skills} />
                 <ChipSection
@@ -312,73 +357,63 @@ function FounderPageContent() {
                 />
               </div>
 
-              <div className="space-y-1.5">
-                <h3 className="text-xs font-medium uppercase tracking-wider text-zinc-500">
-                  City
-                </h3>
-                {data.founder.city ? (
-                  <p className="text-sm text-zinc-800">{data.founder.city}</p>
-                ) : (
-                  <p className="text-sm text-zinc-400">Not publicly listed</p>
-                )}
-              </div>
+              {founderCity && (
+                <div className="space-y-1.5">
+                  <h3 className="text-xs font-medium uppercase tracking-wider text-zinc-500">
+                    City
+                  </h3>
+                  <p className="text-sm text-zinc-800">{founderCity}</p>
+                </div>
+              )}
 
-              <div className="space-y-1.5">
-                <h3 className="text-xs font-medium uppercase tracking-wider text-zinc-500">
-                  Bio
-                </h3>
-                {data.founder.bio ? (
+              {founderBio && (
+                <div className="space-y-1.5">
+                  <h3 className="text-xs font-medium uppercase tracking-wider text-zinc-500">
+                    Bio
+                  </h3>
                   <p className="text-sm leading-relaxed text-zinc-700">
-                    {data.founder.bio}
+                    {founderBio}
                   </p>
-                ) : (
-                  <p className="text-sm text-zinc-400">Not publicly listed</p>
-                )}
-              </div>
+                </div>
+              )}
             </section>
 
             <section className="rounded-2xl border border-zinc-200 bg-white p-6 shadow-xs space-y-4">
               <h2 className="text-base font-semibold text-zinc-900">
                 About {data.startup.name}
               </h2>
-              {data.startup.description ? (
+              {aboutDescription && (
                 <p className="text-sm leading-relaxed text-zinc-700">
-                  {data.startup.description}
+                  {aboutDescription}
                 </p>
-              ) : (
-                <p className="text-sm text-zinc-400">Not publicly listed</p>
               )}
 
-              <div className="space-y-1">
-                <h3 className="text-xs font-medium uppercase tracking-wider text-zinc-500">
-                  Website
-                </h3>
-                {data.startup.website ? (
+              {websiteUrl && (
+                <div className="space-y-1">
+                  <h3 className="text-xs font-medium uppercase tracking-wider text-zinc-500">
+                    Website
+                  </h3>
                   <a
-                    href={data.startup.website}
+                    href={websiteUrl}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-block text-sm font-medium text-zinc-800 underline underline-offset-4 hover:text-zinc-600"
                   >
-                    {data.startup.website}
+                    {websiteUrl}
                   </a>
-                ) : (
-                  <p className="text-sm text-zinc-400">Not publicly listed</p>
-                )}
-              </div>
+                </div>
+              )}
 
-              <div className="space-y-1">
-                <h3 className="text-xs font-medium uppercase tracking-wider text-zinc-500">
-                  Why work here
-                </h3>
-                {data.startup.whyWorkHere ? (
+              {whyWorkHere && (
+                <div className="space-y-1">
+                  <h3 className="text-xs font-medium uppercase tracking-wider text-zinc-500">
+                    Why work here
+                  </h3>
                   <p className="text-sm leading-relaxed text-zinc-700">
-                    {data.startup.whyWorkHere}
+                    {whyWorkHere}
                   </p>
-                ) : (
-                  <p className="text-sm text-zinc-400">Not publicly listed</p>
-                )}
-              </div>
+                </div>
+              )}
             </section>
 
             <section className="rounded-2xl border border-zinc-200 bg-white p-6 shadow-xs space-y-3">
@@ -433,7 +468,8 @@ function FounderPageContent() {
               </button>
             </div>
           </>
-        ) : null}
+          );
+        })() : null}
       </div>
     </main>
   );
